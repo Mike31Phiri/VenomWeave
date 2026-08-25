@@ -2,7 +2,7 @@
 
 This is the backend service for the VenomWeave CI/CD Pipeline Poisoning Detection platform, built with FastAPI, PostgreSQL, and SQLAlchemy.
 
-## Prerequisites
+## Prerequisites:
 
 - Docker and Docker Compose
 - Or Python 3.11+ and PostgreSQL installed locally
